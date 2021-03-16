@@ -1,8 +1,8 @@
 # Video Analyzing Server
 ## Description
-This server is used to process video files received from the client application. Requests to this server go only from the main server. As a separate unit, this server is designed to share the load with the main server. The video server receives requests containing video files and returns files with a log, which will be written to the database on the main server.
+This server is used to process video files received from the client application. Requests to this server go only from the client. As a separate unit, this server is designed to share the load with the main server. The video server receives requests containing video files, saves those files, creates log files, and sends these logs to the Store Server to be written to the database.
 ## Principle of operation
-The server collects requests from the main server, which contain video files that are transmitted from the client application. These video files have a specification of 1 frame per second and the algorithm is capable of working at any resolution.
+The server collects requests from the client. Video files sent from user have a specification of 1 frame per second and the algorithm is capable of working at any resolution.
 ## Video analysis
 The video is analyzed using the python library face_recognition. This library provides tools for finding people's faces in images, no matter the first time or not. It is possible to further improve face recognition to generate more detailed states and logs in general.
 ## Log generation algorithm
