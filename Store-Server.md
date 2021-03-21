@@ -12,6 +12,7 @@ Authorization: Basic YWRtaW5hZG1pbjphZG1pbnBhc3N3b3Jk
 Cache-Control: no-cache
 ```
 
+### See mouse database as an administrator
 ```http
 GET /api/show_mouse_db HTTP/1.1
 Host: 34.71.243.7:8000
@@ -19,6 +20,7 @@ Authorization: Basic YWRtaW5hZG1pbjphZG1pbnBhc3N3b3Jk
 Cache-Control: no-cache
 ```
 
+### See keyboard database as an administrator
 ```http
 GET /api/show_keyboard_db HTTP/1.1
 Host: 34.71.243.7:8000
@@ -26,6 +28,7 @@ Authorization: Basic YWRtaW5hZG1pbjphZG1pbnBhc3N3b3Jk
 Cache-Control: no-cache
 ```
 
+### See window database as an administrator
 ```http
 GET /api/show_window_db HTTP/1.1
 Host: 34.71.243.7:8000
@@ -33,6 +36,7 @@ Authorization: Basic YWRtaW5hZG1pbjphZG1pbnBhc3N3b3Jk
 Cache-Control: no-cache
 ```
 
+### Get suspicious activity of particular person for a particular period (only for administrators)
 ```http
 GET /api/get_suspicious?start_day=13/03/2021&amp;end_day=16/03/2021&amp;email=i.safin@innopolis.university HTTP/1.1
 Host: 34.71.243.7.:8000
