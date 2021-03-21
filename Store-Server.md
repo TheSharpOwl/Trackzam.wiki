@@ -5,6 +5,14 @@ This server gets requests from the client and Video Server. All the data sent by
 
 ## Requests description
 
+### See video database as an administrator
+
+```http
+GET /api/show_video_db HTTP/1.1
+Host: 34.71.243.7:8000
+Authorization: Basic YWRtaW5hZG1pbjphZG1pbnBhc3N3b3Jk
+Cache-Control: no-cache
+```
 
 ### See audio database as an administrator
 ``` http
