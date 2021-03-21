@@ -71,3 +71,51 @@ Content-Type: text/plain
 
 ------WebKitFormBoundary7MA4YWxkTrZu0gW--
 ```
+
+```http
+POST /api/send_window_logs?email=i.safin@innopolis.university HTTP/1.1
+Host: 34.71.243.7:8000
+enctype: multipart/form-data
+Authorization: Basic dXNlcm5hbWU6dXNlcm5hbWVwYXNzd29yZA==
+Cache-Control: no-cache
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundary7MA4YWxkTrZu0gW
+
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="file"; filename="activeWindow.txt"
+Content-Type: text/plain
+
+
+------WebKitFormBoundary7MA4YWxkTrZu0gW--
+```
+
+```http
+POST /api/send_mouse_logs?email=i.safin@innopolis.university HTTP/1.1
+Host: 34.71.243.7:8000
+enctype: multipart/form-data
+Authorization: Basic dXNlcm5hbWU6dXNlcm5hbWVwYXNzd29yZA==
+Cache-Control: no-cache
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundary7MA4YWxkTrZu0gW
+
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="file"; filename="mouse.txt"
+Content-Type: text/plain
+
+
+------WebKitFormBoundary7MA4YWxkTrZu0gW--
+```
+
+```http
+POST /api/send_video_logs?email=i.safin@innopolis.university HTTP/1.1
+Host: 34.71.243.7:8000
+enctype: multipart/form-data
+Authorization: Basic dXNlcm5hbWU6dXNlcm5hbWVwYXNzd29yZA==
+Cache-Control: no-cache
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundary7MA4YWxkTrZu0gW
+
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="file"; filename="videoCapture.mp4"
+Content-Type: video/mp4
+
+
+------WebKitFormBoundary7MA4YWxkTrZu0gW--
+```
