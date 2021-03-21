@@ -88,7 +88,7 @@ Content-Type: text/plain
 ------WebKitFormBoundary7MA4YWxkTrZu0gW--
 ```
 
-Send video logs
+### Send window logs
 ```http
 POST /api/send_window_logs?email=i.safin@innopolis.university HTTP/1.1
 Host: 34.71.243.7:8000
