@@ -3,10 +3,39 @@
 This server gets requests from the client and Video Server. All the data sent by clients and the Video Server is stored in a database. When requested, data can be fetched from databases and sent as HTTP Response. Also, the server can find suspicious behavior when requested.  
 
 
+## Requests description
+
 ``` http
 GET /api/show_audio_db HTTP/1.1
 Host: 34.71.243.7:8000
 Authorization: Basic YWRtaW5hZG1pbjphZG1pbnBhc3N3b3Jk
 Cache-Control: no-cache
-Postman-Token: 886e2c0d-d31c-a744-19f7-170b45e0c748
+```
+
+```http
+GET /api/show_mouse_db HTTP/1.1
+Host: 34.71.243.7:8000
+Authorization: Basic YWRtaW5hZG1pbjphZG1pbnBhc3N3b3Jk
+Cache-Control: no-cache
+```
+
+```http
+GET /api/show_keyboard_db HTTP/1.1
+Host: 34.71.243.7:8000
+Authorization: Basic YWRtaW5hZG1pbjphZG1pbnBhc3N3b3Jk
+Cache-Control: no-cache
+```
+
+```http
+GET /api/show_window_db HTTP/1.1
+Host: 34.71.243.7:8000
+Authorization: Basic YWRtaW5hZG1pbjphZG1pbnBhc3N3b3Jk
+Cache-Control: no-cache
+```
+
+```http
+GET /api/get_suspicious?start_day=13/03/2021&amp;end_day=16/03/2021&amp;email=i.safin@innopolis.university HTTP/1.1
+Host: 34.71.243.7.:8000
+Authorization: Basic YWRtaW5hZG1pbjphZG1pbnBhc3N3b3Jk
+Cache-Control: no-cache
 ```
