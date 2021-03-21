@@ -114,6 +114,7 @@ Content-Type: text/plain
 ------WebKitFormBoundary7MA4YWxkTrZu0gW--
 ```
 
+### Send video file
 ```http
 POST /api/send_video_file?email=i.safin@innopolis.university&amp;start_time=14/03/2021 19:48:12 HTTP/1.1
 Host: 34.71.243.7:8080
