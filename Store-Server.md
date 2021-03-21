@@ -55,3 +55,19 @@ Content-Type: text/plain
 
 ------WebKitFormBoundary7MA4YWxkTrZu0gW--
 ```
+
+```http
+POST /api/send_audio_logs?email=i.safin@innopolis.university HTTP/1.1
+Host: 34.71.243.7:8000
+enctype: multipart/form-data
+Authorization: Basic dXNlcm5hbWU6dXNlcm5hbWVwYXNzd29yZA==
+Cache-Control: no-cache
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundary7MA4YWxkTrZu0gW
+
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="file"; filename="audioVolume.txt"
+Content-Type: text/plain
+
+
+------WebKitFormBoundary7MA4YWxkTrZu0gW--
+```
